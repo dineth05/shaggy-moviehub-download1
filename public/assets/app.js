@@ -1,0 +1,1 @@
+function copyText(value){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(value).then(()=>alert('Link copied!')).catch(()=>fallback(value));}else fallback(value)}function fallback(value){const el=document.createElement('textarea');el.value=value;document.body.appendChild(el);el.select();document.execCommand('copy');el.remove();alert('Link copied!')}
